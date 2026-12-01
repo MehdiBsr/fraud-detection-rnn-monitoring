@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific files
+data/
+*.csv
+*.pt
+*.parquet
+*.pt
+*.pth
+*.pkl
+*.h5
